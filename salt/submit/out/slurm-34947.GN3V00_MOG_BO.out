@@ -1,0 +1,218 @@
+Hostname: compute-gpu-0-1.local
+CPU count: 1
+Obtaining file:///home/xucabvsr/salt
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: pytest==7.4.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (7.4.2)
+Requirement already satisfied: pytest-cov==4.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (4.1.0)
+Requirement already satisfied: comet_ml==3.49.7 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (3.49.7)
+Requirement already satisfied: tqdm==4.66.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (4.66.1)
+Requirement already satisfied: rich==13.6.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (13.6.0)
+Requirement already satisfied: pre-commit==3.5.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (3.5.0)
+Requirement already satisfied: ruff==0.2.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (0.2.2)
+Requirement already satisfied: h5py==3.10.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (3.10.0)
+Requirement already satisfied: numpy==1.24.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.24.2)
+Requirement already satisfied: torch==2.2.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (2.2.1)
+Requirement already satisfied: lightning==2.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (2.2.0)
+Requirement already satisfied: jsonargparse==4.32.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (4.32.0)
+Requirement already satisfied: torchmetrics==1.2.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.2.1)
+Requirement already satisfied: onnx==1.16.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.16.0)
+Requirement already satisfied: onnxruntime==1.15.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.15.1)
+Requirement already satisfied: atlas-ftag-tools==0.2.6 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (0.2.6)
+Requirement already satisfied: scipy==1.12.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.12.0)
+Requirement already satisfied: lion-pytorch==0.2.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (0.2.2)
+Requirement already satisfied: PyYAML>=5.1 in ./conda/envs/salt/lib/python3.11/site-packages (from atlas-ftag-tools==0.2.6->salt-ml==0.9) (6.0.2)
+Requirement already satisfied: dulwich!=0.20.33,>=0.20.6 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (0.24.1)
+Requirement already satisfied: everett<3.2.0,>=1.0.1 in ./conda/envs/salt/lib/python3.11/site-packages (from everett[ini]<3.2.0,>=1.0.1->comet_ml==3.49.7->salt-ml==0.9) (3.1.0)
+Requirement already satisfied: jsonschema!=3.1.0,>=2.6.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (4.25.0)
+Requirement already satisfied: psutil>=5.6.3 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (7.0.0)
+Requirement already satisfied: python-box<7.0.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (6.1.0)
+Requirement already satisfied: requests-toolbelt>=0.8.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (1.0.0)
+Requirement already satisfied: requests>=2.18.4 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.32.4)
+Requirement already satisfied: semantic-version>=2.8.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.10.0)
+Requirement already satisfied: sentry-sdk>=1.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.34.1)
+Requirement already satisfied: simplejson in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (3.20.1)
+Requirement already satisfied: urllib3>=1.21.1 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.5.0)
+Requirement already satisfied: wrapt>=1.11.2 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (1.17.3)
+Requirement already satisfied: wurlitzer>=1.0.2 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (3.1.1)
+Requirement already satisfied: argcomplete>=3.3.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (3.6.2)
+Requirement already satisfied: docstring-parser>=0.15 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (0.17.0)
+Requirement already satisfied: typeshed-client>=2.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (2.8.2)
+Requirement already satisfied: fsspec<2025.0,>=2022.5.0 in ./conda/envs/salt/lib/python3.11/site-packages (from fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (2024.12.0)
+Requirement already satisfied: lightning-utilities<2.0,>=0.8.0 in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (0.15.2)
+Requirement already satisfied: packaging<25.0,>=20.0 in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (24.2)
+Requirement already satisfied: typing-extensions<6.0,>=4.4.0 in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (4.14.1)
+Requirement already satisfied: pytorch-lightning in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (2.5.2)
+Requirement already satisfied: filelock in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (3.18.0)
+Requirement already satisfied: sympy in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (1.14.0)
+Requirement already satisfied: networkx in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (3.5)
+Requirement already satisfied: jinja2 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: nvidia-cudnn-cu12==8.9.2.26 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (8.9.2.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.1.3.1 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.3.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.0.2.54 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (11.0.2.54)
+Requirement already satisfied: nvidia-curand-cu12==10.3.2.106 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (10.3.2.106)
+Requirement already satisfied: nvidia-cusolver-cu12==11.4.5.107 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (11.4.5.107)
+Requirement already satisfied: nvidia-cusparse-cu12==12.1.0.106 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.0.106)
+Requirement already satisfied: nvidia-nccl-cu12==2.19.3 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (2.19.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: triton==2.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (2.2.0)
+Requirement already satisfied: nvidia-nvjitlink-cu12 in ./conda/envs/salt/lib/python3.11/site-packages (from nvidia-cusolver-cu12==11.4.5.107->torch==2.2.1->salt-ml==0.9) (12.9.86)
+Requirement already satisfied: protobuf>=3.20.2 in ./conda/envs/salt/lib/python3.11/site-packages (from onnx==1.16.0->salt-ml==0.9) (6.31.1)
+Requirement already satisfied: coloredlogs in ./conda/envs/salt/lib/python3.11/site-packages (from onnxruntime==1.15.1->salt-ml==0.9) (15.0.1)
+Requirement already satisfied: flatbuffers in ./conda/envs/salt/lib/python3.11/site-packages (from onnxruntime==1.15.1->salt-ml==0.9) (25.2.10)
+Requirement already satisfied: cfgv>=2.0.0 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (3.4.0)
+Requirement already satisfied: identify>=1.0.0 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (2.6.13)
+Requirement already satisfied: nodeenv>=0.11.1 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (1.9.1)
+Requirement already satisfied: virtualenv>=20.10.0 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (20.33.1)
+Requirement already satisfied: iniconfig in ./conda/envs/salt/lib/python3.11/site-packages (from pytest==7.4.2->salt-ml==0.9) (2.1.0)
+Requirement already satisfied: pluggy<2.0,>=0.12 in ./conda/envs/salt/lib/python3.11/site-packages (from pytest==7.4.2->salt-ml==0.9) (1.6.0)
+Requirement already satisfied: coverage>=5.2.1 in ./conda/envs/salt/lib/python3.11/site-packages (from coverage[toml]>=5.2.1->pytest-cov==4.1.0->salt-ml==0.9) (7.10.3)
+Requirement already satisfied: markdown-it-py>=2.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from rich==13.6.0->salt-ml==0.9) (4.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in ./conda/envs/salt/lib/python3.11/site-packages (from rich==13.6.0->salt-ml==0.9) (2.19.2)
+Requirement already satisfied: configobj in ./conda/envs/salt/lib/python3.11/site-packages (from everett[ini]<3.2.0,>=1.0.1->comet_ml==3.49.7->salt-ml==0.9) (5.0.9)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in ./conda/envs/salt/lib/python3.11/site-packages (from fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (3.12.15)
+Requirement already satisfied: setuptools in ./conda/envs/salt/lib/python3.11/site-packages (from lightning-utilities<2.0,>=0.8.0->lightning==2.2.0->salt-ml==0.9) (80.9.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (25.3.0)
+Requirement already satisfied: frozenlist>=1.1.1 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (1.7.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (6.6.4)
+Requirement already satisfied: propcache>=0.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (0.3.2)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (1.20.1)
+Requirement already satisfied: idna>=2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from yarl<2.0,>=1.17.0->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (3.10)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonschema!=3.1.0,>=2.6.0->comet_ml==3.49.7->salt-ml==0.9) (2025.4.1)
+Requirement already satisfied: referencing>=0.28.4 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonschema!=3.1.0,>=2.6.0->comet_ml==3.49.7->salt-ml==0.9) (0.36.2)
+Requirement already satisfied: rpds-py>=0.7.1 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonschema!=3.1.0,>=2.6.0->comet_ml==3.49.7->salt-ml==0.9) (0.27.0)
+Requirement already satisfied: mdurl~=0.1 in ./conda/envs/salt/lib/python3.11/site-packages (from markdown-it-py>=2.2.0->rich==13.6.0->salt-ml==0.9) (0.1.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./conda/envs/salt/lib/python3.11/site-packages (from requests>=2.18.4->comet_ml==3.49.7->salt-ml==0.9) (3.4.3)
+Requirement already satisfied: certifi>=2017.4.17 in ./conda/envs/salt/lib/python3.11/site-packages (from requests>=2.18.4->comet_ml==3.49.7->salt-ml==0.9) (2025.8.3)
+Requirement already satisfied: importlib_resources>=1.4.0 in ./conda/envs/salt/lib/python3.11/site-packages (from typeshed-client>=2.1.0->jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (6.5.2)
+Requirement already satisfied: distlib<1,>=0.3.7 in ./conda/envs/salt/lib/python3.11/site-packages (from virtualenv>=20.10.0->pre-commit==3.5.0->salt-ml==0.9) (0.4.0)
+Requirement already satisfied: platformdirs<5,>=3.9.1 in ./conda/envs/salt/lib/python3.11/site-packages (from virtualenv>=20.10.0->pre-commit==3.5.0->salt-ml==0.9) (4.3.8)
+Requirement already satisfied: humanfriendly>=9.1 in ./conda/envs/salt/lib/python3.11/site-packages (from coloredlogs->onnxruntime==1.15.1->salt-ml==0.9) (10.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jinja2->torch==2.2.1->salt-ml==0.9) (3.0.2)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from sympy->torch==2.2.1->salt-ml==0.9) (1.3.0)
+Building wheels for collected packages: salt-ml
+  Building editable for salt-ml (pyproject.toml): started
+  Building editable for salt-ml (pyproject.toml): finished with status 'done'
+  Created wheel for salt-ml: filename=salt_ml-0.9-0.editable-py3-none-any.whl size=4570 sha256=63be267cd2dfb0989f733d33b051c8dde085c110af37c9e9b4a97ecc3db0b05d
+  Stored in directory: /tmp/pip-ephem-wheel-cache-r6tg9rgz/wheels/10/5a/46/83519407363490424c87075d40ff67752c186d3ad7807cf28e
+Successfully built salt-ml
+Installing collected packages: salt-ml
+  Attempting uninstall: salt-ml
+    Found existing installation: salt-ml 0.9
+    Can't uninstall 'salt-ml'. No files were found to uninstall.
+Successfully installed salt-ml-0.9
+/home/xucabvsr/salt/python_install/bin/salt
+Running training for GN3V00_MOG_BO.yaml
+/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/fabric/__init__.py:40: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[rank: 0] Seed set to 42
+CometLogger will be initialized in online mode
+Using bfloat16 Automatic Mixed Precision (AMP)
+Trainer already configured with model summary callbacks: [<class 'lightning.pytorch.callbacks.model_summary.ModelSummary'>]. Skipping setting a default `ModelSummary` callback.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+COMET INFO: Experiment is live on comet.com https://www.comet.com/rathorevedant99/salt/598a934ca58c47549a1b68a76cae4152
+
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [2]
+Loading `train_dataloader` to estimate number of stepping batches.
+Alpha Param: 0.5
+----------------------------------------------------------------------------------------------------
+Created training dataset with 10,000,000 entries
+Created validation dataset with 500,000 entries
+---------------------------------------------------------------------------------------------------- 
+
+----------------------------------------------------------------------------------------------------
+Created output dir /home/xucabvsr/salt/logs/GN3V00_MoG_BO_20250824-T143114 
+---------------------------------------------------------------------------------------------------- 
+
+
+  | Name            | Type                   | Params
+-----------------------------------------------------------
+0 | model           | SaltModel              | 11.5 M
+1 | model.init_nets | ModuleList             | 543 K 
+2 | model.tasks     | ModuleList             | 348 K 
+3 | model.encoder   | TransformerV2          | 10.6 M
+4 | model.pool_net  | GlobalAttentionPooling | 257   
+5 | norm            | InputNorm              | 0     
+-----------------------------------------------------------
+11.5 M    Trainable params
+0         Non-trainable params
+11.5 M    Total params
+46.125    Total estimated model params size (MB)
+SLURM auto-requeueing enabled. Setting signal handlers.
+Sanity Checking: |          | 0/? [00:00<?, ?it/s]Sanity Checking:   0%|          | 0/2 [00:00<?, ?it/s]Sanity Checking DataLoader 0:   0%|          | 0/2 [00:00<?, ?it/s]Sanity Checking DataLoader 0: 100%|██████████| 2/2 [00:01<00:00,  1.00it/s]                                                                           Training: |          | 0/? [00:00<?, ?it/s]Training:   0%|          | 0/5000 [00:00<?, ?it/s]Epoch 0:   0%|          | 0/5000 [00:00<?, ?it/s] Epoch 0:   1%|          | 50/5000 [00:08<13:16,  6.21it/s]Epoch 0:   1%|          | 50/5000 [00:08<13:16,  6.21it/s, v_num=4152]Epoch 0:   2%|▏         | 100/5000 [00:15<12:50,  6.36it/s, v_num=4152]Epoch 0:   2%|▏         | 100/5000 [00:15<12:50,  6.36it/s, v_num=4152]Epoch 0:   3%|▎         | 150/5000 [00:23<12:46,  6.33it/s, v_num=4152]Epoch 0:   3%|▎         | 150/5000 [00:23<12:46,  6.33it/s, v_num=4152]Epoch 0:   4%|▍         | 200/5000 [00:31<12:34,  6.36it/s, v_num=4152]Epoch 0:   4%|▍         | 200/5000 [00:31<12:34,  6.36it/s, v_num=4152]Epoch 0:   5%|▌         | 250/5000 [00:39<12:24,  6.38it/s, v_num=4152]Epoch 0:   5%|▌         | 250/5000 [00:39<12:24,  6.38it/s, v_num=4152]Epoch 0:   6%|▌         | 300/5000 [00:46<12:15,  6.39it/s, v_num=4152]Epoch 0:   6%|▌         | 300/5000 [00:46<12:15,  6.39it/s, v_num=4152]Epoch 0:   7%|▋         | 350/5000 [00:54<12:06,  6.40it/s, v_num=4152]Epoch 0:   7%|▋         | 350/5000 [00:54<12:06,  6.40it/s, v_num=4152]Epoch 0:   8%|▊         | 400/5000 [01:02<11:57,  6.42it/s, v_num=4152]Epoch 0:   8%|▊         | 400/5000 [01:02<11:57,  6.42it/s, v_num=4152]Epoch 0:   9%|▉         | 450/5000 [01:10<11:48,  6.42it/s, v_num=4152]Epoch 0:   9%|▉         | 450/5000 [01:10<11:48,  6.42it/s, v_num=4152]Epoch 0:  10%|█         | 500/5000 [01:17<11:41,  6.41it/s, v_num=4152]Epoch 0:  10%|█         | 500/5000 [01:17<11:41,  6.41it/s, v_num=4152]Epoch 0:  11%|█         | 550/5000 [01:25<11:35,  6.40it/s, v_num=4152]Epoch 0:  11%|█         | 550/5000 [01:25<11:35,  6.40it/s, v_num=4152]Epoch 0:  12%|█▏        | 600/5000 [01:33<11:27,  6.40it/s, v_num=4152]Epoch 0:  12%|█▏        | 600/5000 [01:33<11:27,  6.40it/s, v_num=4152]Epoch 0:  13%|█▎        | 650/5000 [01:41<11:19,  6.41it/s, v_num=4152]Epoch 0:  13%|█▎        | 650/5000 [01:41<11:19,  6.41it/s, v_num=4152]Epoch 0:  14%|█▍        | 700/5000 [01:49<11:10,  6.41it/s, v_num=4152]Epoch 0:  14%|█▍        | 700/5000 [01:49<11:10,  6.41it/s, v_num=4152]Epoch 0:  15%|█▌        | 750/5000 [01:57<11:03,  6.41it/s, v_num=4152]Epoch 0:  15%|█▌        | 750/5000 [01:57<11:03,  6.41it/s, v_num=4152]Epoch 0:  16%|█▌        | 800/5000 [02:04<10:55,  6.41it/s, v_num=4152]Epoch 0:  16%|█▌        | 800/5000 [02:04<10:55,  6.41it/s, v_num=4152]Epoch 0:  17%|█▋        | 850/5000 [02:12<10:47,  6.41it/s, v_num=4152]Epoch 0:  17%|█▋        | 850/5000 [02:12<10:47,  6.41it/s, v_num=4152]Epoch 0:  18%|█▊        | 900/5000 [02:20<10:39,  6.42it/s, v_num=4152]Epoch 0:  18%|█▊        | 900/5000 [02:20<10:39,  6.42it/s, v_num=4152]Epoch 0:  19%|█▉        | 950/5000 [02:28<10:31,  6.42it/s, v_num=4152]Epoch 0:  19%|█▉        | 950/5000 [02:28<10:31,  6.42it/s, v_num=4152]Epoch 0:  20%|██        | 1000/5000 [02:35<10:23,  6.41it/s, v_num=4152]Epoch 0:  20%|██        | 1000/5000 [02:35<10:23,  6.41it/s, v_num=4152]Epoch 0:  21%|██        | 1050/5000 [02:43<10:15,  6.42it/s, v_num=4152]Epoch 0:  21%|██        | 1050/5000 [02:43<10:15,  6.42it/s, v_num=4152]Epoch 0:  22%|██▏       | 1100/5000 [02:51<10:07,  6.42it/s, v_num=4152]Epoch 0:  22%|██▏       | 1100/5000 [02:51<10:07,  6.42it/s, v_num=4152]Epoch 0:  23%|██▎       | 1150/5000 [02:59<09:59,  6.42it/s, v_num=4152]Epoch 0:  23%|██▎       | 1150/5000 [02:59<09:59,  6.42it/s, v_num=4152]Epoch 0:  24%|██▍       | 1200/5000 [03:06<09:51,  6.42it/s, v_num=4152]Epoch 0:  24%|██▍       | 1200/5000 [03:06<09:51,  6.42it/s, v_num=4152]Epoch 0:  25%|██▌       | 1250/5000 [03:14<09:43,  6.42it/s, v_num=4152]Epoch 0:  25%|██▌       | 1250/5000 [03:14<09:43,  6.42it/s, v_num=4152]Epoch 0:  26%|██▌       | 1300/5000 [03:22<09:36,  6.42it/s, v_num=4152]Epoch 0:  26%|██▌       | 1300/5000 [03:22<09:36,  6.42it/s, v_num=4152]Epoch 0:  27%|██▋       | 1350/5000 [03:30<09:28,  6.43it/s, v_num=4152]Epoch 0:  27%|██▋       | 1350/5000 [03:30<09:28,  6.43it/s, v_num=4152]Epoch 0:  28%|██▊       | 1400/5000 [03:37<09:20,  6.43it/s, v_num=4152]Epoch 0:  28%|██▊       | 1400/5000 [03:37<09:20,  6.43it/s, v_num=4152]Epoch 0:  29%|██▉       | 1450/5000 [03:45<09:12,  6.43it/s, v_num=4152]Epoch 0:  29%|██▉       | 1450/5000 [03:45<09:12,  6.42it/s, v_num=4152]Epoch 0:  30%|███       | 1500/5000 [03:53<09:04,  6.43it/s, v_num=4152]Epoch 0:  30%|███       | 1500/5000 [03:53<09:04,  6.43it/s, v_num=4152]Epoch 0:  31%|███       | 1550/5000 [04:01<08:56,  6.43it/s, v_num=4152]Epoch 0:  31%|███       | 1550/5000 [04:01<08:56,  6.43it/s, v_num=4152]Epoch 0:  32%|███▏      | 1600/5000 [04:09<08:49,  6.43it/s, v_num=4152]Epoch 0:  32%|███▏      | 1600/5000 [04:09<08:49,  6.43it/s, v_num=4152]Epoch 0:  33%|███▎      | 1650/5000 [04:16<08:41,  6.43it/s, v_num=4152]Epoch 0:  33%|███▎      | 1650/5000 [04:16<08:41,  6.43it/s, v_num=4152]Epoch 0:  34%|███▍      | 1700/5000 [04:24<08:33,  6.42it/s, v_num=4152]Epoch 0:  34%|███▍      | 1700/5000 [04:24<08:33,  6.42it/s, v_num=4152]Epoch 0:  35%|███▌      | 1750/5000 [04:32<08:25,  6.42it/s, v_num=4152]Epoch 0:  35%|███▌      | 1750/5000 [04:32<08:25,  6.42it/s, v_num=4152]Epoch 0:  36%|███▌      | 1800/5000 [04:40<08:18,  6.42it/s, v_num=4152]Epoch 0:  36%|███▌      | 1800/5000 [04:40<08:18,  6.42it/s, v_num=4152]Epoch 0:  37%|███▋      | 1850/5000 [04:47<08:10,  6.42it/s, v_num=4152]Epoch 0:  37%|███▋      | 1850/5000 [04:47<08:10,  6.42it/s, v_num=4152]Epoch 0:  38%|███▊      | 1900/5000 [04:55<08:02,  6.43it/s, v_num=4152]Epoch 0:  38%|███▊      | 1900/5000 [04:55<08:02,  6.43it/s, v_num=4152]Epoch 0:  39%|███▉      | 1950/5000 [05:03<07:54,  6.43it/s, v_num=4152]Epoch 0:  39%|███▉      | 1950/5000 [05:03<07:54,  6.43it/s, v_num=4152]Epoch 0:  40%|████      | 2000/5000 [05:11<07:46,  6.43it/s, v_num=4152]Epoch 0:  40%|████      | 2000/5000 [05:11<07:46,  6.43it/s, v_num=4152]Epoch 0:  41%|████      | 2050/5000 [05:18<07:38,  6.43it/s, v_num=4152]Epoch 0:  41%|████      | 2050/5000 [05:18<07:38,  6.43it/s, v_num=4152]Epoch 0:  42%|████▏     | 2100/5000 [05:26<07:30,  6.43it/s, v_num=4152]Epoch 0:  42%|████▏     | 2100/5000 [05:26<07:30,  6.43it/s, v_num=4152]Epoch 0:  43%|████▎     | 2150/5000 [05:34<07:22,  6.43it/s, v_num=4152]Epoch 0:  43%|████▎     | 2150/5000 [05:34<07:22,  6.43it/s, v_num=4152]Epoch 0:  44%|████▍     | 2200/5000 [05:41<07:15,  6.44it/s, v_num=4152]Epoch 0:  44%|████▍     | 2200/5000 [05:41<07:15,  6.44it/s, v_num=4152]Epoch 0:  45%|████▌     | 2250/5000 [05:49<07:07,  6.44it/s, v_num=4152]Epoch 0:  45%|████▌     | 2250/5000 [05:49<07:07,  6.44it/s, v_num=4152]Epoch 0:  46%|████▌     | 2300/5000 [05:57<06:59,  6.44it/s, v_num=4152]Epoch 0:  46%|████▌     | 2300/5000 [05:57<06:59,  6.44it/s, v_num=4152]Epoch 0:  47%|████▋     | 2350/5000 [06:05<06:51,  6.44it/s, v_num=4152]Epoch 0:  47%|████▋     | 2350/5000 [06:05<06:51,  6.44it/s, v_num=4152]Epoch 0:  48%|████▊     | 2400/5000 [06:12<06:43,  6.44it/s, v_num=4152]Epoch 0:  48%|████▊     | 2400/5000 [06:12<06:43,  6.44it/s, v_num=4152]Epoch 0:  49%|████▉     | 2450/5000 [06:20<06:36,  6.44it/s, v_num=4152]Epoch 0:  49%|████▉     | 2450/5000 [06:20<06:36,  6.44it/s, v_num=4152]Epoch 0:  50%|█████     | 2500/5000 [06:28<06:28,  6.44it/s, v_num=4152]Epoch 0:  50%|█████     | 2500/5000 [06:28<06:28,  6.44it/s, v_num=4152]Epoch 0:  51%|█████     | 2550/5000 [06:35<06:20,  6.44it/s, v_num=4152]Epoch 0:  51%|█████     | 2550/5000 [06:35<06:20,  6.44it/s, v_num=4152]Epoch 0:  52%|█████▏    | 2600/5000 [06:43<06:12,  6.44it/s, v_num=4152]Epoch 0:  52%|█████▏    | 2600/5000 [06:43<06:12,  6.44it/s, v_num=4152]Epoch 0:  53%|█████▎    | 2650/5000 [06:51<06:04,  6.44it/s, v_num=4152]Epoch 0:  53%|█████▎    | 2650/5000 [06:51<06:04,  6.44it/s, v_num=4152]Epoch 0:  54%|█████▍    | 2700/5000 [06:59<05:56,  6.44it/s, v_num=4152]Epoch 0:  54%|█████▍    | 2700/5000 [06:59<05:56,  6.44it/s, v_num=4152]Epoch 0:  55%|█████▌    | 2750/5000 [07:06<05:49,  6.44it/s, v_num=4152]Epoch 0:  55%|█████▌    | 2750/5000 [07:06<05:49,  6.44it/s, v_num=4152]Epoch 0:  56%|█████▌    | 2800/5000 [07:14<05:41,  6.44it/s, v_num=4152]Epoch 0:  56%|█████▌    | 2800/5000 [07:14<05:41,  6.44it/s, v_num=4152]Epoch 0:  57%|█████▋    | 2850/5000 [07:22<05:33,  6.44it/s, v_num=4152]Epoch 0:  57%|█████▋    | 2850/5000 [07:22<05:33,  6.44it/s, v_num=4152]Epoch 0:  58%|█████▊    | 2900/5000 [07:30<05:25,  6.44it/s, v_num=4152]Epoch 0:  58%|█████▊    | 2900/5000 [07:30<05:25,  6.44it/s, v_num=4152]Epoch 0:  59%|█████▉    | 2950/5000 [07:37<05:18,  6.44it/s, v_num=4152]Epoch 0:  59%|█████▉    | 2950/5000 [07:37<05:18,  6.44it/s, v_num=4152]Epoch 0:  60%|██████    | 3000/5000 [07:45<05:10,  6.44it/s, v_num=4152]Epoch 0:  60%|██████    | 3000/5000 [07:45<05:10,  6.44it/s, v_num=4152]Epoch 0:  61%|██████    | 3050/5000 [07:53<05:02,  6.44it/s, v_num=4152]Epoch 0:  61%|██████    | 3050/5000 [07:53<05:02,  6.44it/s, v_num=4152]Epoch 0:  62%|██████▏   | 3100/5000 [08:01<04:54,  6.44it/s, v_num=4152]Epoch 0:  62%|██████▏   | 3100/5000 [08:01<04:54,  6.44it/s, v_num=4152]Epoch 0:  63%|██████▎   | 3150/5000 [08:08<04:47,  6.44it/s, v_num=4152]Epoch 0:  63%|██████▎   | 3150/5000 [08:08<04:47,  6.44it/s, v_num=4152]Epoch 0:  64%|██████▍   | 3200/5000 [08:16<04:39,  6.45it/s, v_num=4152]Epoch 0:  64%|██████▍   | 3200/5000 [08:16<04:39,  6.45it/s, v_num=4152]Epoch 0:  65%|██████▌   | 3250/5000 [08:24<04:31,  6.45it/s, v_num=4152]Epoch 0:  65%|██████▌   | 3250/5000 [08:24<04:31,  6.45it/s, v_num=4152]Epoch 0:  66%|██████▌   | 3300/5000 [08:31<04:23,  6.45it/s, v_num=4152]Epoch 0:  66%|██████▌   | 3300/5000 [08:31<04:23,  6.45it/s, v_num=4152]Epoch 0:  67%|██████▋   | 3350/5000 [08:39<04:15,  6.45it/s, v_num=4152]Epoch 0:  67%|██████▋   | 3350/5000 [08:39<04:15,  6.45it/s, v_num=4152]Epoch 0:  68%|██████▊   | 3400/5000 [08:47<04:08,  6.45it/s, v_num=4152]Epoch 0:  68%|██████▊   | 3400/5000 [08:47<04:08,  6.45it/s, v_num=4152]Epoch 0:  69%|██████▉   | 3450/5000 [08:55<04:00,  6.45it/s, v_num=4152]Epoch 0:  69%|██████▉   | 3450/5000 [08:55<04:00,  6.45it/s, v_num=4152]Epoch 0:  70%|███████   | 3500/5000 [09:02<03:52,  6.45it/s, v_num=4152]Epoch 0:  70%|███████   | 3500/5000 [09:02<03:52,  6.45it/s, v_num=4152]Epoch 0:  71%|███████   | 3550/5000 [09:10<03:44,  6.45it/s, v_num=4152]Epoch 0:  71%|███████   | 3550/5000 [09:10<03:44,  6.45it/s, v_num=4152]Epoch 0:  72%|███████▏  | 3600/5000 [09:18<03:37,  6.45it/s, v_num=4152]Epoch 0:  72%|███████▏  | 3600/5000 [09:18<03:37,  6.45it/s, v_num=4152]Epoch 0:  73%|███████▎  | 3650/5000 [09:26<03:29,  6.45it/s, v_num=4152]Epoch 0:  73%|███████▎  | 3650/5000 [09:26<03:29,  6.45it/s, v_num=4152]Epoch 0:  74%|███████▍  | 3700/5000 [09:33<03:21,  6.45it/s, v_num=4152]Epoch 0:  74%|███████▍  | 3700/5000 [09:33<03:21,  6.45it/s, v_num=4152]Epoch 0:  75%|███████▌  | 3750/5000 [09:41<03:13,  6.45it/s, v_num=4152]Epoch 0:  75%|███████▌  | 3750/5000 [09:41<03:13,  6.45it/s, v_num=4152]Epoch 0:  76%|███████▌  | 3800/5000 [09:49<03:06,  6.45it/s, v_num=4152]Epoch 0:  76%|███████▌  | 3800/5000 [09:49<03:06,  6.45it/s, v_num=4152]Epoch 0:  77%|███████▋  | 3850/5000 [09:56<02:58,  6.45it/s, v_num=4152]Epoch 0:  77%|███████▋  | 3850/5000 [09:56<02:58,  6.45it/s, v_num=4152]Epoch 0:  78%|███████▊  | 3900/5000 [10:04<02:50,  6.45it/s, v_num=4152]Epoch 0:  78%|███████▊  | 3900/5000 [10:04<02:50,  6.45it/s, v_num=4152]Epoch 0:  79%|███████▉  | 3950/5000 [10:12<02:42,  6.45it/s, v_num=4152]Epoch 0:  79%|███████▉  | 3950/5000 [10:12<02:42,  6.45it/s, v_num=4152]Epoch 0:  80%|████████  | 4000/5000 [10:20<02:35,  6.45it/s, v_num=4152]Epoch 0:  80%|████████  | 4000/5000 [10:20<02:35,  6.45it/s, v_num=4152]Epoch 0:  81%|████████  | 4050/5000 [10:27<02:27,  6.45it/s, v_num=4152]Epoch 0:  81%|████████  | 4050/5000 [10:27<02:27,  6.45it/s, v_num=4152]Epoch 0:  82%|████████▏ | 4100/5000 [10:35<02:19,  6.45it/s, v_num=4152]Epoch 0:  82%|████████▏ | 4100/5000 [10:35<02:19,  6.45it/s, v_num=4152]Epoch 0:  83%|████████▎ | 4150/5000 [10:43<02:11,  6.45it/s, v_num=4152]Epoch 0:  83%|████████▎ | 4150/5000 [10:43<02:11,  6.45it/s, v_num=4152]Epoch 0:  84%|████████▍ | 4200/5000 [10:50<02:03,  6.45it/s, v_num=4152]Epoch 0:  84%|████████▍ | 4200/5000 [10:50<02:03,  6.45it/s, v_num=4152]Epoch 0:  85%|████████▌ | 4250/5000 [10:58<01:56,  6.45it/s, v_num=4152]Epoch 0:  85%|████████▌ | 4250/5000 [10:58<01:56,  6.45it/s, v_num=4152]Epoch 0:  86%|████████▌ | 4300/5000 [11:06<01:48,  6.45it/s, v_num=4152]Epoch 0:  86%|████████▌ | 4300/5000 [11:06<01:48,  6.45it/s, v_num=4152]Epoch 0:  87%|████████▋ | 4350/5000 [11:14<01:40,  6.45it/s, v_num=4152]Epoch 0:  87%|████████▋ | 4350/5000 [11:14<01:40,  6.45it/s, v_num=4152]Epoch 0:  88%|████████▊ | 4400/5000 [11:21<01:32,  6.45it/s, v_num=4152]Epoch 0:  88%|████████▊ | 4400/5000 [11:21<01:32,  6.45it/s, v_num=4152]Epoch 0:  89%|████████▉ | 4450/5000 [11:29<01:25,  6.45it/s, v_num=4152]Epoch 0:  89%|████████▉ | 4450/5000 [11:29<01:25,  6.45it/s, v_num=4152]Epoch 0:  90%|█████████ | 4500/5000 [11:37<01:17,  6.45it/s, v_num=4152]Epoch 0:  90%|█████████ | 4500/5000 [11:37<01:17,  6.45it/s, v_num=4152]Epoch 0:  91%|█████████ | 4550/5000 [11:45<01:09,  6.45it/s, v_num=4152]Epoch 0:  91%|█████████ | 4550/5000 [11:45<01:09,  6.45it/s, v_num=4152]Epoch 0:  92%|█████████▏| 4600/5000 [11:52<01:01,  6.45it/s, v_num=4152]Epoch 0:  92%|█████████▏| 4600/5000 [11:52<01:01,  6.45it/s, v_num=4152]Epoch 0:  93%|█████████▎| 4650/5000 [12:00<00:54,  6.45it/s, v_num=4152]Epoch 0:  93%|█████████▎| 4650/5000 [12:00<00:54,  6.45it/s, v_num=4152]Epoch 0:  94%|█████████▍| 4700/5000 [12:08<00:46,  6.45it/s, v_num=4152]Epoch 0:  94%|█████████▍| 4700/5000 [12:08<00:46,  6.45it/s, v_num=4152]Epoch 0:  95%|█████████▌| 4750/5000 [12:15<00:38,  6.46it/s, v_num=4152]Epoch 0:  95%|█████████▌| 4750/5000 [12:15<00:38,  6.46it/s, v_num=4152]Epoch 0:  96%|█████████▌| 4800/5000 [12:23<00:30,  6.46it/s, v_num=4152]Epoch 0:  96%|█████████▌| 4800/5000 [12:23<00:30,  6.46it/s, v_num=4152]Epoch 0:  97%|█████████▋| 4850/5000 [12:31<00:23,  6.46it/s, v_num=4152]Epoch 0:  97%|█████████▋| 4850/5000 [12:31<00:23,  6.46it/s, v_num=4152]Epoch 0:  98%|█████████▊| 4900/5000 [12:39<00:15,  6.46it/s, v_num=4152]Epoch 0:  98%|█████████▊| 4900/5000 [12:39<00:15,  6.46it/s, v_num=4152]Epoch 0:  99%|█████████▉| 4950/5000 [12:46<00:07,  6.45it/s, v_num=4152]Epoch 0:  99%|█████████▉| 4950/5000 [12:46<00:07,  6.45it/s, v_num=4152]Epoch 0: 100%|██████████| 5000/5000 [12:54<00:00,  6.46it/s, v_num=4152]Epoch 0: 100%|██████████| 5000/5000 [12:54<00:00,  6.46it/s, v_num=4152]
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation:   0%|          | 0/250 [00:00<?, ?it/s][A
+Validation DataLoader 0:   0%|          | 0/250 [00:00<?, ?it/s][A
+Validation DataLoader 0:  20%|██        | 50/250 [00:02<00:09, 20.41it/s][A
+Validation DataLoader 0:  40%|████      | 100/250 [00:04<00:07, 20.95it/s][A
+Validation DataLoader 0:  60%|██████    | 150/250 [00:07<00:04, 21.23it/s][A
+Validation DataLoader 0:  80%|████████  | 200/250 [00:09<00:02, 21.54it/s][A
+Validation DataLoader 0: 100%|██████████| 250/250 [00:11<00:00, 21.49it/s][A
+Traceback (most recent call last):
+  File "/home/xucabvsr/salt/python_install/bin/salt", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/xucabvsr/salt/salt/main.py", line 17, in main
+    SaltCLI(
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/cli.py", line 388, in __init__
+    self._run_subcommand(self.subcommand)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/cli.py", line 679, in _run_subcommand
+    fn(**fn_kwargs)
+  File "/home/xucabvsr/salt/salt/utils/cli.py", line 99, in fit
+    self.trainer.fit(model, **kwargs)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 543, in fit
+    call._call_and_handle_interrupt(
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 44, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 579, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 986, in _run
+    results = self._run_stage()
+              ^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 1032, in _run_stage
+    self.fit_loop.run()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py", line 206, in run
+    self.on_advance_end()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py", line 378, in on_advance_end
+    call._call_callback_hooks(trainer, "on_train_epoch_end", monitoring_callbacks=True)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 208, in _call_callback_hooks
+    fn(trainer, trainer.lightning_module, *args, **kwargs)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/callbacks/model_checkpoint.py", line 323, in on_train_epoch_end
+    self._save_topk_checkpoint(trainer, monitor_candidates)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/callbacks/model_checkpoint.py", line 385, in _save_topk_checkpoint
+    self._save_none_monitor_checkpoint(trainer, monitor_candidates)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/callbacks/model_checkpoint.py", line 713, in _save_none_monitor_checkpoint
+    self._save_checkpoint(trainer, filepath)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/callbacks/model_checkpoint.py", line 388, in _save_checkpoint
+    trainer.save_checkpoint(filepath, self.save_weights_only)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 1380, in save_checkpoint
+    self.strategy.save_checkpoint(checkpoint, filepath, storage_options=storage_options)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/strategies/strategy.py", line 491, in save_checkpoint
+    self.checkpoint_io.save_checkpoint(checkpoint, filepath, storage_options=storage_options)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/fabric/plugins/io/torch_io.py", line 58, in save_checkpoint
+    _atomic_save(checkpoint, path)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/fabric/utilities/cloud_io.py", line 78, in _atomic_save
+    with fsspec.open(filepath, "wb") as f:
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/fsspec/core.py", line 134, in __exit__
+    self.close()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/fsspec/core.py", line 154, in close
+    f.close()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/fsspec/implementations/local.py", line 449, in close
+    return self.f.close()
+           ^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device
+                                                                          [AEpoch 0: 100%|██████████| 5000/5000 [13:06<00:00,  6.36it/s, v_num=4152]Epoch 0: 100%|██████████| 5000/5000 [13:06<00:00,  6.36it/s, v_num=4152]Epoch 0: 100%|██████████| 5000/5000 [13:08<00:00,  6.34it/s, v_num=4152]srun: error: compute-gpu-0-1: task 0: Exited with exit code 1

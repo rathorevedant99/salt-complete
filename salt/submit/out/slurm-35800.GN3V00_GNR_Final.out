@@ -1,0 +1,271 @@
+Hostname: compute-gpu-0-1.local
+CPU count: 1
+Obtaining file:///home/xucabvsr/salt
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: pytest==7.4.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (7.4.2)
+Requirement already satisfied: pytest-cov==4.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (4.1.0)
+Requirement already satisfied: comet_ml==3.49.7 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (3.49.7)
+Requirement already satisfied: tqdm==4.66.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (4.66.1)
+Requirement already satisfied: rich==13.6.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (13.6.0)
+Requirement already satisfied: pre-commit==3.5.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (3.5.0)
+Requirement already satisfied: ruff==0.2.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (0.2.2)
+Requirement already satisfied: h5py==3.10.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (3.10.0)
+Requirement already satisfied: numpy==1.24.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.24.2)
+Requirement already satisfied: torch==2.2.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (2.2.1)
+Requirement already satisfied: lightning==2.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (2.2.0)
+Requirement already satisfied: jsonargparse==4.32.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (4.32.0)
+Requirement already satisfied: torchmetrics==1.2.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.2.1)
+Requirement already satisfied: onnx==1.16.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.16.0)
+Requirement already satisfied: onnxruntime==1.15.1 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.15.1)
+Requirement already satisfied: atlas-ftag-tools==0.2.6 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (0.2.6)
+Requirement already satisfied: scipy==1.12.0 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (1.12.0)
+Requirement already satisfied: lion-pytorch==0.2.2 in ./conda/envs/salt/lib/python3.11/site-packages (from salt-ml==0.9) (0.2.2)
+Requirement already satisfied: PyYAML>=5.1 in ./conda/envs/salt/lib/python3.11/site-packages (from atlas-ftag-tools==0.2.6->salt-ml==0.9) (6.0.2)
+Requirement already satisfied: dulwich!=0.20.33,>=0.20.6 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (0.24.1)
+Requirement already satisfied: everett<3.2.0,>=1.0.1 in ./conda/envs/salt/lib/python3.11/site-packages (from everett[ini]<3.2.0,>=1.0.1->comet_ml==3.49.7->salt-ml==0.9) (3.1.0)
+Requirement already satisfied: jsonschema!=3.1.0,>=2.6.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (4.25.0)
+Requirement already satisfied: psutil>=5.6.3 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (7.0.0)
+Requirement already satisfied: python-box<7.0.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (6.1.0)
+Requirement already satisfied: requests-toolbelt>=0.8.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (1.0.0)
+Requirement already satisfied: requests>=2.18.4 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.32.4)
+Requirement already satisfied: semantic-version>=2.8.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.10.0)
+Requirement already satisfied: sentry-sdk>=1.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.34.1)
+Requirement already satisfied: simplejson in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (3.20.1)
+Requirement already satisfied: urllib3>=1.21.1 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (2.5.0)
+Requirement already satisfied: wrapt>=1.11.2 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (1.17.3)
+Requirement already satisfied: wurlitzer>=1.0.2 in ./conda/envs/salt/lib/python3.11/site-packages (from comet_ml==3.49.7->salt-ml==0.9) (3.1.1)
+Requirement already satisfied: argcomplete>=3.3.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (3.6.2)
+Requirement already satisfied: docstring-parser>=0.15 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (0.17.0)
+Requirement already satisfied: typeshed-client>=2.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (2.8.2)
+Requirement already satisfied: fsspec<2025.0,>=2022.5.0 in ./conda/envs/salt/lib/python3.11/site-packages (from fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (2024.12.0)
+Requirement already satisfied: lightning-utilities<2.0,>=0.8.0 in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (0.15.2)
+Requirement already satisfied: packaging<25.0,>=20.0 in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (24.2)
+Requirement already satisfied: typing-extensions<6.0,>=4.4.0 in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (4.14.1)
+Requirement already satisfied: pytorch-lightning in ./conda/envs/salt/lib/python3.11/site-packages (from lightning==2.2.0->salt-ml==0.9) (2.5.2)
+Requirement already satisfied: filelock in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (3.18.0)
+Requirement already satisfied: sympy in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (1.14.0)
+Requirement already satisfied: networkx in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (3.5)
+Requirement already satisfied: jinja2 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: nvidia-cudnn-cu12==8.9.2.26 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (8.9.2.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.1.3.1 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.3.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.0.2.54 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (11.0.2.54)
+Requirement already satisfied: nvidia-curand-cu12==10.3.2.106 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (10.3.2.106)
+Requirement already satisfied: nvidia-cusolver-cu12==11.4.5.107 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (11.4.5.107)
+Requirement already satisfied: nvidia-cusparse-cu12==12.1.0.106 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.0.106)
+Requirement already satisfied: nvidia-nccl-cu12==2.19.3 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (2.19.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.1.105 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (12.1.105)
+Requirement already satisfied: triton==2.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from torch==2.2.1->salt-ml==0.9) (2.2.0)
+Requirement already satisfied: nvidia-nvjitlink-cu12 in ./conda/envs/salt/lib/python3.11/site-packages (from nvidia-cusolver-cu12==11.4.5.107->torch==2.2.1->salt-ml==0.9) (12.9.86)
+Requirement already satisfied: protobuf>=3.20.2 in ./conda/envs/salt/lib/python3.11/site-packages (from onnx==1.16.0->salt-ml==0.9) (6.31.1)
+Requirement already satisfied: coloredlogs in ./conda/envs/salt/lib/python3.11/site-packages (from onnxruntime==1.15.1->salt-ml==0.9) (15.0.1)
+Requirement already satisfied: flatbuffers in ./conda/envs/salt/lib/python3.11/site-packages (from onnxruntime==1.15.1->salt-ml==0.9) (25.2.10)
+Requirement already satisfied: cfgv>=2.0.0 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (3.4.0)
+Requirement already satisfied: identify>=1.0.0 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (2.6.13)
+Requirement already satisfied: nodeenv>=0.11.1 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (1.9.1)
+Requirement already satisfied: virtualenv>=20.10.0 in ./conda/envs/salt/lib/python3.11/site-packages (from pre-commit==3.5.0->salt-ml==0.9) (20.33.1)
+Requirement already satisfied: iniconfig in ./conda/envs/salt/lib/python3.11/site-packages (from pytest==7.4.2->salt-ml==0.9) (2.1.0)
+Requirement already satisfied: pluggy<2.0,>=0.12 in ./conda/envs/salt/lib/python3.11/site-packages (from pytest==7.4.2->salt-ml==0.9) (1.6.0)
+Requirement already satisfied: coverage>=5.2.1 in ./conda/envs/salt/lib/python3.11/site-packages (from coverage[toml]>=5.2.1->pytest-cov==4.1.0->salt-ml==0.9) (7.10.3)
+Requirement already satisfied: markdown-it-py>=2.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from rich==13.6.0->salt-ml==0.9) (4.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in ./conda/envs/salt/lib/python3.11/site-packages (from rich==13.6.0->salt-ml==0.9) (2.19.2)
+Requirement already satisfied: configobj in ./conda/envs/salt/lib/python3.11/site-packages (from everett[ini]<3.2.0,>=1.0.1->comet_ml==3.49.7->salt-ml==0.9) (5.0.9)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in ./conda/envs/salt/lib/python3.11/site-packages (from fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (3.12.15)
+Requirement already satisfied: setuptools in ./conda/envs/salt/lib/python3.11/site-packages (from lightning-utilities<2.0,>=0.8.0->lightning==2.2.0->salt-ml==0.9) (80.9.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (25.3.0)
+Requirement already satisfied: frozenlist>=1.1.1 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (1.7.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (6.6.4)
+Requirement already satisfied: propcache>=0.2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (0.3.2)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in ./conda/envs/salt/lib/python3.11/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (1.20.1)
+Requirement already satisfied: idna>=2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from yarl<2.0,>=1.17.0->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<2025.0,>=2022.5.0->lightning==2.2.0->salt-ml==0.9) (3.10)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonschema!=3.1.0,>=2.6.0->comet_ml==3.49.7->salt-ml==0.9) (2025.4.1)
+Requirement already satisfied: referencing>=0.28.4 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonschema!=3.1.0,>=2.6.0->comet_ml==3.49.7->salt-ml==0.9) (0.36.2)
+Requirement already satisfied: rpds-py>=0.7.1 in ./conda/envs/salt/lib/python3.11/site-packages (from jsonschema!=3.1.0,>=2.6.0->comet_ml==3.49.7->salt-ml==0.9) (0.27.0)
+Requirement already satisfied: mdurl~=0.1 in ./conda/envs/salt/lib/python3.11/site-packages (from markdown-it-py>=2.2.0->rich==13.6.0->salt-ml==0.9) (0.1.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./conda/envs/salt/lib/python3.11/site-packages (from requests>=2.18.4->comet_ml==3.49.7->salt-ml==0.9) (3.4.3)
+Requirement already satisfied: certifi>=2017.4.17 in ./conda/envs/salt/lib/python3.11/site-packages (from requests>=2.18.4->comet_ml==3.49.7->salt-ml==0.9) (2025.8.3)
+Requirement already satisfied: importlib_resources>=1.4.0 in ./conda/envs/salt/lib/python3.11/site-packages (from typeshed-client>=2.1.0->jsonargparse[argcomplete,signatures]==4.32.0->salt-ml==0.9) (6.5.2)
+Requirement already satisfied: distlib<1,>=0.3.7 in ./conda/envs/salt/lib/python3.11/site-packages (from virtualenv>=20.10.0->pre-commit==3.5.0->salt-ml==0.9) (0.4.0)
+Requirement already satisfied: platformdirs<5,>=3.9.1 in ./conda/envs/salt/lib/python3.11/site-packages (from virtualenv>=20.10.0->pre-commit==3.5.0->salt-ml==0.9) (4.3.8)
+Requirement already satisfied: humanfriendly>=9.1 in ./conda/envs/salt/lib/python3.11/site-packages (from coloredlogs->onnxruntime==1.15.1->salt-ml==0.9) (10.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./conda/envs/salt/lib/python3.11/site-packages (from jinja2->torch==2.2.1->salt-ml==0.9) (3.0.2)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./conda/envs/salt/lib/python3.11/site-packages (from sympy->torch==2.2.1->salt-ml==0.9) (1.3.0)
+Building wheels for collected packages: salt-ml
+  Building editable for salt-ml (pyproject.toml): started
+  Building editable for salt-ml (pyproject.toml): finished with status 'done'
+  Created wheel for salt-ml: filename=salt_ml-0.9-0.editable-py3-none-any.whl size=4570 sha256=b3aaa41814705222e350945a193f2beb1429e57abcc3424fdae25a189d578819
+  Stored in directory: /tmp/pip-ephem-wheel-cache-bovgjf_i/wheels/10/5a/46/83519407363490424c87075d40ff67752c186d3ad7807cf28e
+Successfully built salt-ml
+Installing collected packages: salt-ml
+  Attempting uninstall: salt-ml
+    Found existing installation: salt-ml 0.9
+    Can't uninstall 'salt-ml'. No files were found to uninstall.
+Successfully installed salt-ml-0.9
+/home/xucabvsr/salt/python_install/bin/salt
+Running training for GN3V00_GNR_Final.yaml
+/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/fabric/__init__.py:40: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[rank: 0] Seed set to 42
+CometLogger will be initialized in online mode
+Using bfloat16 Automatic Mixed Precision (AMP)
+Trainer already configured with model summary callbacks: [<class 'lightning.pytorch.callbacks.model_summary.ModelSummary'>]. Skipping setting a default `ModelSummary` callback.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+COMET INFO: Experiment is live on comet.com https://www.comet.com/rathorevedant99/salt/b12e5de1e3a146a98befb656ce6a7415
+
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [2]
+Loading `train_dataloader` to estimate number of stepping batches.
+Alpha Param: 0.25
+----------------------------------------------------------------------------------------------------
+Created training dataset with 30,000,000 entries
+Created validation dataset with 500,000 entries
+---------------------------------------------------------------------------------------------------- 
+
+----------------------------------------------------------------------------------------------------
+Created output dir /home/xucabvsr/salt/logs/GN3V00_GNR_Final 
+---------------------------------------------------------------------------------------------------- 
+
+
+  | Name            | Type                   | Params
+-----------------------------------------------------------
+0 | model           | SaltModel              | 11.5 M
+1 | model.init_nets | ModuleList             | 543 K 
+2 | model.tasks     | ModuleList             | 347 K 
+3 | model.encoder   | TransformerV2          | 10.6 M
+4 | model.pool_net  | GlobalAttentionPooling | 257   
+5 | norm            | InputNorm              | 0     
+-----------------------------------------------------------
+11.5 M    Trainable params
+0         Non-trainable params
+11.5 M    Total params
+46.124    Total estimated model params size (MB)
+SLURM auto-requeueing enabled. Setting signal handlers.
+Sanity Checking: |          | 0/? [00:00<?, ?it/s]Sanity Checking:   0%|          | 0/2 [00:00<?, ?it/s]Sanity Checking DataLoader 0:   0%|          | 0/2 [00:00<?, ?it/s]Sanity Checking DataLoader 0: 100%|██████████| 2/2 [00:01<00:00,  1.81it/s]                                                                           Training: |          | 0/? [00:00<?, ?it/s]Training:   0%|          | 0/10000 [00:00<?, ?it/s]Epoch 0:   0%|          | 0/10000 [00:00<?, ?it/s] Epoch 0:   0%|          | 50/10000 [00:11<36:53,  4.49it/s]Epoch 0:   0%|          | 50/10000 [00:11<36:53,  4.49it/s, v_num=7415]Epoch 0:   1%|          | 100/10000 [00:22<36:28,  4.52it/s, v_num=7415]Epoch 0:   1%|          | 100/10000 [00:22<36:28,  4.52it/s, v_num=7415]Epoch 0:   2%|▏         | 150/10000 [00:32<36:03,  4.55it/s, v_num=7415]Epoch 0:   2%|▏         | 150/10000 [00:32<36:04,  4.55it/s, v_num=7415]Epoch 0:   2%|▏         | 200/10000 [00:43<35:41,  4.58it/s, v_num=7415]Epoch 0:   2%|▏         | 200/10000 [00:43<35:41,  4.58it/s, v_num=7415]Epoch 0:   2%|▎         | 250/10000 [00:54<35:31,  4.58it/s, v_num=7415]Epoch 0:   2%|▎         | 250/10000 [00:54<35:31,  4.58it/s, v_num=7415]Epoch 0:   3%|▎         | 300/10000 [01:05<35:18,  4.58it/s, v_num=7415]Epoch 0:   3%|▎         | 300/10000 [01:05<35:18,  4.58it/s, v_num=7415]Epoch 0:   4%|▎         | 350/10000 [01:16<35:05,  4.58it/s, v_num=7415]Epoch 0:   4%|▎         | 350/10000 [01:16<35:05,  4.58it/s, v_num=7415]Epoch 0:   4%|▍         | 400/10000 [01:27<35:01,  4.57it/s, v_num=7415]Epoch 0:   4%|▍         | 400/10000 [01:27<35:01,  4.57it/s, v_num=7415]Epoch 0:   4%|▍         | 450/10000 [01:38<34:50,  4.57it/s, v_num=7415]Epoch 0:   4%|▍         | 450/10000 [01:38<34:50,  4.57it/s, v_num=7415]Epoch 0:   5%|▌         | 500/10000 [01:49<34:37,  4.57it/s, v_num=7415]Epoch 0:   5%|▌         | 500/10000 [01:49<34:38,  4.57it/s, v_num=7415]Epoch 0:   6%|▌         | 550/10000 [02:00<34:26,  4.57it/s, v_num=7415]Epoch 0:   6%|▌         | 550/10000 [02:00<34:26,  4.57it/s, v_num=7415]Epoch 0:   6%|▌         | 600/10000 [02:11<34:14,  4.57it/s, v_num=7415]Epoch 0:   6%|▌         | 600/10000 [02:11<34:15,  4.57it/s, v_num=7415]Epoch 0:   6%|▋         | 650/10000 [02:22<34:03,  4.57it/s, v_num=7415]Epoch 0:   6%|▋         | 650/10000 [02:22<34:03,  4.57it/s, v_num=7415]Epoch 0:   7%|▋         | 700/10000 [02:32<33:50,  4.58it/s, v_num=7415]Epoch 0:   7%|▋         | 700/10000 [02:32<33:50,  4.58it/s, v_num=7415]Epoch 0:   8%|▊         | 750/10000 [02:43<33:38,  4.58it/s, v_num=7415]Epoch 0:   8%|▊         | 750/10000 [02:43<33:38,  4.58it/s, v_num=7415]Epoch 0:   8%|▊         | 800/10000 [02:54<33:27,  4.58it/s, v_num=7415]Epoch 0:   8%|▊         | 800/10000 [02:54<33:27,  4.58it/s, v_num=7415]Epoch 0:   8%|▊         | 850/10000 [03:05<33:15,  4.58it/s, v_num=7415]Epoch 0:   8%|▊         | 850/10000 [03:05<33:15,  4.58it/s, v_num=7415]Epoch 0:   9%|▉         | 900/10000 [03:16<33:slurmstepd: error: *** STEP 35800.0 ON compute-gpu-0-1 CANCELLED AT 2025-09-02T04:48:33 ***
+[rank: 0] Received SIGTERM: 15
+Bypassing SIGTERM: 15
+srun: Job step aborted: Waiting up to 62 seconds for job step to finish.
+Exception in thread Thread-7 (_pin_memory_loop):
+Traceback (most recent call last):
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+slurmstepd: error: *** JOB 35800 ON compute-gpu-0-1 CANCELLED AT 2025-09-02T04:48:33 ***
+srun: got SIGCONT
+    self.run()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/utils/data/_utils/pin_memory.py", line 53, in _pin_memory_loop
+    do_one_step()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/utils/data/_utils/pin_memory.py", line 30, in do_one_step
+    r = in_queue.get(timeout=MP_STATUS_CHECK_INTERVAL)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+srun: forcing job termination
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/queues.py", line 122, in get
+    return _ForkingPickler.loads(res)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/multiprocessing/reductions.py", line 495, in rebuild_storage_fd
+    fd = df.detach()
+         ^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/resource_sharer.py", line 57, in detach
+    with _resource_sharer.get_connection(self._id) as conn:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/resource_sharer.py", line 86, in get_connection
+    c = Client(address, authkey=process.current_process().authkey)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/connection.py", line 525, in Client
+    answer_challenge(c, authkey)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/connection.py", line 774, in answer_challenge
+    response = connection.recv_bytes(256)        # reject large message
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+Traceback (most recent call last):
+  File "/home/xucabvsr/salt/python_install/bin/salt", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/xucabvsr/salt/salt/main.py", line 17, in main
+    SaltCLI(
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/cli.py", line 388, in __init__
+    self._run_subcommand(self.subcommand)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/cli.py", line 679, in _run_subcommand
+    fn(**fn_kwargs)
+  File "/home/xucabvsr/salt/salt/utils/cli.py", line 110, in fit
+    self.trainer.fit(model, **kwargs)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 543, in fit
+    call._call_and_handle_interrupt(
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 44, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 579, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 986, in _run
+    results = self._run_stage()
+              ^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 1032, in _run_stage
+    self.fit_loop.run()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py", line 205, in run
+    self.advance()
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py", line 363, in advance
+    self.epoch_loop.run(self._data_fetcher)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/training_epoch_loop.py", line 138, in run
+    self.advance(data_fetcher)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/training_epoch_loop.py", line 242, in advance
+    batch_output = self.automatic_optimization.run(trainer.optimizers[0], batch_idx, kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 191, in run
+    self._optimizer_step(batch_idx, closure)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 269, in _optimizer_step
+    call._call_lightning_module_hook(
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 157, in _call_lightning_module_hook
+    output = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/core/module.py", line 1303, in optimizer_step
+    optimizer.step(closure=optimizer_closure)
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/core/optimizer.py", line 152, in step
+    step_output = self._strategy.optimizer_step(self._optimizer, closure, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/strategies/strategy.py", line 239, in optimizer_step
+    return self.precision_plugin.optimizer_step(optimizer, model=model, closure=closure, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/plugins/precision/amp.py", line 77, in optimizer_step
+    return super().optimizer_step(optimizer, model=model, closure=closure, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lightning/pytorch/plugins/precision/precision.py", line 122, in optimizer_step
+    return optimizer.step(closure=closure, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/optim/lr_scheduler.py", line 75, in wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/optim/optimizer.py", line 385, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lion_pytorch/lion_pytorch.py", line 88, in step
+    self.update_fn(
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/lion_pytorch/lion_pytorch.py", line 21, in update_fn
+    update = exp_avg.clone().mul_(beta1).add(grad, alpha = 1. - beta1).sign_()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xucabvsr/salt/conda/envs/salt/lib/python3.11/site-packages/torch/utils/data/_utils/signal_handling.py", line 66, in handler
+    _error_if_any_worker_fails()
+RuntimeError: DataLoader worker (pid 77660) is killed by signal: Terminated. 
+04,  4.59it/s, v_num=7415]Epoch 0:   9%|▉         | 900/10000 [03:16<33:04,  4.59it/s, v_num=7415]Epoch 0:  10%|▉         | 950/10000 [03:27<32:53,  4.59it/s, v_num=7415]Epoch 0:  10%|▉         | 950/10000 [03:27<32:53,  4.59it/s, v_num=7415]Epoch 0:  10%|█         | 1000/10000 [03:37<32:41,  4.59it/s, v_num=7415]Epoch 0:  10%|█         | 1000/10000 [03:37<32:41,  4.59it/s, v_num=7415]Epoch 0:  10%|█         | 1000/10000 [03:46<33:54,  4.42it/s, v_num=7415]srun: error: compute-gpu-0-1: task 0: Exited with exit code 1

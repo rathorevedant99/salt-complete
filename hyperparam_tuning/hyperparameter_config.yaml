@@ -1,0 +1,75 @@
+# Hyperparameter tuning configuration template
+# This file can be used as a base for hyperparameter tuning experiments
+
+# Base configuration to inherit from
+base_config: "salt/configs/GN2.yaml"
+
+# Hyperparameter search space
+hyperparameters:
+  learning_rate:
+    values: [1e-4, 5e-4, 1e-3]
+    param_path: "model.lrs_config.max"
+  
+  batch_size:
+    values: [500, 1000, 2000]
+    param_path: "data.batch_size"
+  
+  weight_decay:
+    values: [1e-5, 1e-4, 1e-3]
+    param_path: "model.lrs_config.weight_decay"
+  
+  alpha:
+    values: [0.25, 0.5, 0.75]
+    param_path: "model.alpha"
+  
+  # MixtureOfGaussians parameters
+  m:
+    values: [2, 3, 4]
+    param_path: "m"
+  
+  ordering_loss_penalty:
+    values: [0.01, 0.1, 1.0]
+    param_path: "ordering_loss_penalty"
+  
+  var_reg_penalty:
+    values: [0.001, 0.01, 0.1]
+    param_path: "var_reg_penalty"
+  
+  weight_reg_penalty:
+    values: [0.0, 0.01, 0.1]
+    param_path: "weight_reg_penalty"
+  
+  weight_entropy_penalty:
+    values: [0.001, 0.01, 0.1]
+    param_path: "weight_entropy_penalty"
+
+# Training settings for hyperparameter tuning
+training:
+  max_epochs: 10
+  num_train: 1000000
+  num_val: 100000
+  early_stopping: true
+  patience: 3
+
+# Logging and output
+output:
+  log_dir: "logs"
+  results_file: "hyperparameter_tuning_results.json"
+  plots_dir: "plots"
+  report_file: "hyperparameter_analysis_report.txt"
+
+# SLURM settings (if using SLURM)
+slurm:
+  partition: "GPU"
+  nodes: 1
+  gpus: 1
+  cpus_per_task: 10
+  memory: "80G"
+  time_limit: "2-00"
+  output_dir: "logs"
+
+# Analysis settings
+analysis:
+  metric: "val_loss"  # Metric to optimize
+  direction: "minimize"  # minimize or maximize
+  top_k: 5  # Number of top configurations to report 

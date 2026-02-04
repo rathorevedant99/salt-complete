@@ -1,0 +1,9 @@
+Hostname: compute-gpu-0-1.local
+CPU count: 1
+Obtaining file:///home/xucabvsr/salt
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+slurmstepd: error: *** JOB 35255 ON compute-gpu-0-1 CANCELLED AT 2025-08-26T17:53:52 ***
